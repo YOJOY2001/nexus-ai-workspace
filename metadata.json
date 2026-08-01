@@ -1,0 +1,6 @@
+{
+  "name": "NexusAI Enterprise Workspace",
+  "description": "Production-ready enterprise AI Workspace platform featuring AI Chat, Document Intelligence, Prompt Library, AI Image Generator, Code Assistant, Tasks, Calendar, and Admin Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
